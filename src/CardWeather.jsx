@@ -17,6 +17,7 @@ export default function CardWheather({ dataWeather, direction }) {
       </div>
     );
   }
+  console.log("hello");
   const { description } = dataWeather.weatherData.weather[0];
   const { temp, temp_min, temp_max } = dataWeather.weatherData.main;
   const currentTemp = Math.round(temp - 273.15);
